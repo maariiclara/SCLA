@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCLA - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="img/gabi/logo.jpg" alt="SCLA Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobrenos.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <div class="auth-buttons">
+                    <button id="login-btn" class="btn-login">Login</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <div id="loginForm">
+                <h2>Login</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Senha</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn-login">Entrar</button>
+                </form>
+                <div class="auth-switch">
+                    <p>Não tem uma conta? <a href="#" id="showRegister">Cadastre-se</a></p>
+                    </div>
+            </div>
+
+            <h2 class="hidden">Cadastro</h2>
+            <div id="registerForm" class="hidden">
+                <h2>Cadastro</h2> <form>
+                    <div class="form-group">
+                        <label for="regName">Nome Completo</label>
+                        <input type="text" id="regName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">E-mail</label>
+                        <input type="email" id="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Senha</label>
+                        <input type="password" id="regPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regConfirmPassword">Confirmar Senha</label>
+                        <input type="password" id="regConfirmPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regType">Tipo de Conta</label>
+                        <select id="regType">
+                            <option value="customer">Cliente</option>
+                            <option value="admin">Administrador</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-login">Cadastrar</button>
+                </form>
+                <div class="auth-switch">
+                    <p>Já tem uma conta? <a href="#" id="showLogin">Faça login</a></p>
+                    </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bg-shape-1"></div>
+        <div class="footer-bg-shape-2"></div>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/gabi/logo branco.png" alt="SCLA Logo">
+            </div>
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="sobrenos.html">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li>
+                    <li><a href="#">Valores</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Ágatha Isabelli - 2025</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+.admin-container {
+    padding: 40px 0;
+    padding-top: 90px; /* Offset for fixed header */
+    display: flex;
+    justify-content: center; /* Center the admin content */
+}
+
+/* Adicione as seguintes propriedades ao .admin-content */
+.admin-content {
+    width: 100%; /* Garante que ocupe a largura total do container */
+    max-width: 1200px; /* Limita a largura máxima para alinhamento */
+    padding: 20px; /* Adiciona um padding interno para melhor espaçamento */
+    background-color: #fff; /* Fundo branco para o conteúdo */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    border-radius: 8px; /* Cantos arredondados */
+}
+
+.admin-content h1 {
+    text-align: center; /* Centraliza o título "Painel Administrativo" */
+    margin-bottom: 30px; /* Espaçamento abaixo do título */
+    color: var(--primary-color);
+}
+
+.admin-tabs {
+    display: flex;
+    justify-content: center; /* Centraliza os botões das abas */
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+    width: 100%;
+    /* Remova max-width daqui, pois .admin-content já define isso */
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--dark-color);
+    transition: all 0.3s;
+}
+
+.tab-btn.active {
+    border-bottom-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.admin-actions {
+    margin-bottom: 20px;
+    text-align: right; /* Alinha o botão "Adicionar Produto" à direita */
+}
+
+.admin-table {
+    overflow-x: auto;
+    width: 100%;
+    /* Remova max-width daqui, pois .admin-content já define isso */
+}
+
+.admin-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table th {
+    background-color: var(--light-color);
+    font-weight: 600;
+}
+
+.admin-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.action-btn {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.edit-btn {
+    background-color: var(--warning-color);
+    color: #000;
+}
+
+.delete-btn {
+    background-color: var(--danger-color);
+    color: white;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+}
+
+/* Add product thumbnail style */
+.product-thumb {
+    width: 3cm; /* Restore to 3cm x 3cm */
+    height: 3cm;
+    background-size: contain; /* Ensure image fits without stretching */
+    background-position: center;
+    border-radius: 5px;
+    display: inline-block;
+}

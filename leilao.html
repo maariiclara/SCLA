@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leilão - SCLA</title>
+    <link rel="stylesheet" href="css/leilao.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="img/lucas/logo(1).jpg" alt="SCLA Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html" class="active">Leilão</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <div class="auth-buttons">
+                    <button id="login-btn" class="btn-login" href="login.html">Login</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="auction-container">
+        <div class="container">
+            <div class="intro-phrase">
+                <h2>Participe dos Nossos Leilões de Itens Especiais</h2>
+                <p>Arremate equipamentos e peças exclusivas com as melhores ofertas. Uma nova chance de negócio espera por você!</p>
+            </div>
+            
+            <div class="auction-guide">
+                <div class="guide-card">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>1. Cadastre-se/Faça Login</h3>
+                    <p>Crie sua conta gratuitamente ou faça login para começar a dar lances.</p>
+                </div>
+                <div class="guide-card">
+                    <i class="fas fa-search"></i>
+                    <h3>2. Encontre Seu Item</h3>
+                    <p>Explore nossas variedades de equipamentos e ferramentas em leilão.</p>
+                </div>
+                <div class="guide-card">
+                    <i class="fas fa-gavel"></i>
+                    <h3>3. Faça Seu Lance</h3>
+                    <p>Dê seu lance e acompanhe o tempo restante. O maior lance leva!</p>
+                </div>
+            </div>
+
+            <h1>Leilões Ativos</h1>
+            
+            <div class="auction-grid" id="auction-items">
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Motor\ industrial.png');"></div>
+                    <div class="auction-info">
+                        <h3>Motor Industrial</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 4.500,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-17T10:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Rodas\ Forjadas\ de\ Alumínio\ caminhao.png');"></div>
+                    <div class="auction-info">
+                        <h3>Lote de Rodas Forjadas de Alumínio</h3>
+                         <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 11.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-17T10:30:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Sistema\ de\ Suspensão\ a\ Ar.png');"></div>
+                    <div class="auction-info">
+                        <h3>Sistema de Suspensão a Ar</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 2.300,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-17T16:45:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                     <div class="auction-image" style="background-image: url('img/lucas/Pneus\ OFF-ROAD.png');"></div>
+                    <div class="auction-info">
+                        <h3>Pneu para Caminhão Off-Road</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 1.200,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-17T11:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                 <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Bateria\ Veicular.png');"></div>
+                    <div class="auction-info">
+                        <h3>Bateria Veicular </h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 1.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-15T09:15:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Sistema\ de\ Freios.png');"></div>
+                    <div class="auction-info">
+                        <h3>Sistema de Freios a Ar</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 5.800,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-16T17:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Conjunto\ de\ Molas\ e\ Amortecedores.png');"></div>
+                    <div class="auction-info">
+                        <h3>Conjunto de Molas e Amortecedores</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 3.100,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-17T12:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Gerador\ a\ Diesel.png');"></div>
+                    <div class="auction-info">
+                        <h3>Gerador a Diesel</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 95.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-18T10:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                     <div class="auction-image" style="background-image: url('img/lucas/Ponte\ Rolante\ Industrial.png');"></div>
+                    <div class="auction-info">
+                        <h3>Ponte Rolante Industrial</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 60.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-19T14:30:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Sistema\ de\ Injeção\ Eletrônica.png');"></div>
+                    <div class="auction-info">
+                        <h3>Sistema de Injeção Eletrônica</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 4.700,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-20T09:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Cabine\ de\ Caminhão.png');"></div>
+                    <div class="auction-info">
+                        <h3>Cabine de Caminhão Premium</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 30.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-21T11:45:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+                <div class="auction-card">
+                    <div class="auction-image" style="background-image: url('img/lucas/Kit\ de\ Ferramentas\ de\ Precisão\ para\ Calibração\ de\ Motores.png');"></div>
+                    <div class="auction-info">
+                        <h3>Kit de Ferramentas de Precisão para Calibração de Motores</h3>
+                        <div class="auction-details">
+                            <p>Lance Atual: <span class="auction-price">R$ 15.000,00</span></p>
+                            <p>Tempo Restante: <span class="countdown" data-end-time="2025-06-22T16:00:00">--:--:--:--</span></p>
+                        </div>
+                        <button class="btn auction-bid-btn">Fazer Lance</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="bid-modal">
+        <div class="modal-content">
+            <span class="close-modal">×</span>
+            <h2 id="bid-modal-title">Fazer um Lance</h2>
+            <img id="bid-item-image" src="" alt="Imagem do Item" class="modal-item-image">
+            <form id="bid-form">
+                <p>Item: <strong id="bid-item-name">Nome do Item</strong></p>
+                <p>Lance Atual: <strong id="current-bid">R$ 0,00</strong></p>
+                <div class="form-group">
+                    <label for="bid-amount">Seu Lance (mínimo: <span id="min-bid">R$ 0,00</span>)</label>
+                    <input type="number" id="bid-amount" step="50" required>
+                </div>
+                <button type="submit" class="btn">Confirmar Lance</button>
+            </form>
+        </div>
+    </div>
+        <!-- Janela do Chatbot -->
+          <button class="chatbot-button" aria-label="Abrir Chatbot">
+        <svg class="chatbot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 21l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+        </svg>
+    </button>
+
+    <div class="chatbot-window">
+        <div class="chatbot-header">
+            <span>Chatbot - SCLA</span>
+            <button class="chatbot-close" aria-label="Fechar Chatbot">&times;</button>
+        </div>
+        <div class="chatbot-messages">
+            <div class="chatbot-message bot">
+                Olá! Como posso ajudar você hoje? Escolha uma pergunta abaixo:
+            </div>
+        </div>
+        <div class="chatbot-questions">
+            <button class="chatbot-question" data-question="1">Como comprar uma peça?</button>
+            <button class="chatbot-question" data-question="2">Qual é o prazo de entrega?</button>
+            <button class="chatbot-question" data-question="3">Como funciona o leilão "Compre 1, Leve 2"?</button>
+            <button class="chatbot-question" data-question="4">Como consigo uma doação?</button>
+            <button class="chatbot-question" data-question="5">Onde posso encontrar mais informações sobre os produtos?</button>
+        </div>
+    </div>
+
+   
+
+        <footer class="footer-new">
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/lucas/logo branco.png" alt="SCLA Logo">
+            </div>
+    
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="quem-somos.html">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li>
+                    <li><a href="#">Valores</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="quem-somos.html#contato">Contato</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Lucas Oliveira</p>
+        </div>
+    </footer>
+
+    <script src="js/leilao.js"></script>
+</body>
+</html>

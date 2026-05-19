@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCLA - Carrinho</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="img/gabi/logo.jpg" alt="SCLA Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="carrinho.html" class="carrinho-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="carrinho-contador">0</span>
+                </a>
+                <div class="auth-buttons">
+                    <button id="login-btn" class="btn-login">Login</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        <div class="cart-content">
+            <h1>Carrinho de Compras e Doações</h1>
+            <div class="cart-grid">
+                <div class="cart-items">
+                    <table id="cart-products">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>Imagem</th>
+                                <th>Preço</th>
+                                <th>Quantidade</th>
+                                <th>Total</th>
+                                <th>Tipo</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="7" class="empty-cart">Seu carrinho está vazio.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="cart-summary">
+                    <h3>Resumo do Pedido</h3>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal (Compras):</span>
+                            <span id="subtotal">R$ 0,00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Doações Solicitadas:</span>
+                            <span id="donations">0 itens</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Frete:</span>
+                            <span id="shipping">R$ 0,00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total (Compras):</span>
+                            <span id="total">R$ 0,00</span>
+                        </div>
+                    </div>
+                    <button id="checkout-btn" class="btn-checkout">Finalizar Compra/Doação</button>
+                    <a href="produtos.html" class="btn-continue-shopping">Continuar Comprando</a>
+                    <a href="doacao.html" class="btn-continue-shopping">Solicitar Mais Doações</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bg-shape-1"></div>
+        <div class="footer-bg-shape-2"></div>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/gabi/logo branco.png" alt="SCLA Logo">
+            </div>
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li>
+                    <li><a href="#">Valores</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Ágatha Isabelli - 2025</p>
+        </div>
+    </footer>
+
+    <script src="js/login.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

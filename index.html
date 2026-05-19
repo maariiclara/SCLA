@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SCLA - HOME</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/produtos.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="img/gabi/logo.jpg" alt="SCLA Logo">
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="doacao.html">Doações</a></li>
+                <li><a href="leilao.html">Leilão</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <div class="auth-buttons">
+                <button href="login.html" id="login-btn" class="btn-login">Login</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<body>
+<!-- CARROSEL -->
+<section class="secao-carrossel" id="inicio">
+    <div class="container-carrossel">
+        <div class="slide-carrossel ativo">
+            <img src="img/gabi/1.jpg" alt="">
+            <button class="carousel-button" href="produtos.html">SAIBA MAIS</button>
+        </div>
+        <div class="slide-carrossel">
+            <img src="img/gabi/2.jpg" alt="">
+            <button class="carousel-button" href="produtos.html">SAIBA MAIS</button>
+            </div>
+        <div class="slide-carrossel">
+            <img src="img/gabi/3.jpg" alt="">
+            <button class="carousel-button" href="leilao.html" >SAIBA MAIS</button>
+            </div>
+    </div>
+</section>
+
+<!-- EFEITO DE NÚMEROS CRESCENDO -->
+  <section class="secao-estatisticas">
+    <div class="container">
+      <div class="item-estatistica">
+        <h3 class="contador" data-target="10">0</h3>
+        <p>países atingidos</p>
+      </div>
+      <div class="item-estatistica">
+        <h3 class="contador" data-target="50000">0</h3>
+        <p>caminhões vendidos</p>
+      </div>
+      <div class="item-estatistica">
+        <h3 class="contador" data-target="30">0</h3>
+        <p>anos de mercado</p>
+      </div>
+    </div>
+  </section>
+
+<!-- PRODUTOS -->
+<main id="main-content" style="padding-top: 70px;"> <section id="materiais" class="materials-section container"> 
+    <h2 class="texto_produtos">CONHEÇA NOSSOS PRODUTOS</h2>
+            <div id="itens-container" class="items-grid">
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="EPI 3M 6800 Full Face Respirator">
+                    <img src="img/lorena/Equipamento de proteção individual 3M.png" alt="Equipamento de proteção individual 3M">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>EPI 3M 6800 Full Face Respirator</h3>
+                        <p class="item-description">Respirador facial completo com proteção contra vapores.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="1">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Montagem e Produção" data-name="Rebitador pneumático Huck 2025">
+                    <img src="img/lorena/Rebitador pneumático Huck 2025.png" alt="Rebitador Pneumático Huck 2025">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Rebitador pneumático Huck 2025</h3>
+                        <p class="item-description">Equipamento pneumático para aplicação de rebites industriais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="2">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Cortadora Makita GA7021">
+                    <img src="img/lorena/Cortadora de disco abrasivo.png" alt="Cortadora Makita GA7021">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Cortadora Makita GA7021</h3>
+                        <p class="item-description">Esmerilhadeira industrial para corte com disco abrasivo.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="3">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+    </section>
+</main>
+
+<!-- DIFERENCIAIS -->
+<section class="diferenciais">
+    <div class="conteiner">
+        <h2>NOSSOS DIFERENCIAIS</h2>
+        <div class="grade-diferenciais">
+            <div class="cartao-diferencial">
+                <i class="fas fa-cogs"></i>
+                <h3>Tecnologia Avançada</h3>
+                <p>Caminhões com as mais modernas tecnologias do mercado.</p>
+            </div>
+            <div class="cartao-diferencial">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Garantia Estendida</h3>
+                <p>Garantia superior à concorrência para sua tranquilidade.</p>
+            </div>
+            <div class="cartao-diferencial">
+                <i class="fas fa-tools"></i>
+                <h3>Ferramentas Especiais</h3>
+                <p>Acessórios e ferramentas para otimizar seu trabalho.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- CARROSEL LEILÃO -->
+    <div class="carrossel-envoltura">
+        <h2 class="carrossel-titulo">FAÇA SEU LANCE E PARTICIPE DO LEILÃO</h2>
+
+        <div class="carrossel-recipiente-3d" id="carrosselRecipiente">
+            <!-- Os cartões serão inseridos aqui pelo JavaScript -->
+        </div>
+    </div>
+
+<!-- CHAT BOT GERAL -->
+<!-- Botão do Chatbot -->
+<button class="chatbot-button" aria-label="Abrir Chatbot">
+    <svg class="chatbot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 21l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+    </svg>
+</button>
+
+<!-- DOAÇÕES -->
+<section class="secao-doacoes" id="inicio">
+    <div class="container-doacoes">
+        <h2 class="doacoes-titulo">DOAÇÕES</h2>
+        <img src="img/gabi/4.png" alt="Imagem de fundo da seção de doações">
+        <button class="doacoes-button">SAIBA MAIS</button>
+
+        <div class="imagens-sobrepostas">
+            <img src="img/gabi/Jogo de espátulas metálicas industriais.png" class="imagem-sobreposta">
+            <img src="img/gabi/Peneira magnética (varinha imantada telescópica).png" class="imagem-sobreposta">
+            <img src="img/gabi/Sugador de óleo manual tipo seringa.png" class="imagem-sobreposta">
+            <img src="img/gabi/Suporte magnético para soquetes e ferramentas.png" class="imagem-sobreposta">
+            <img src="img/gabi/Lâmpada de teste automotiva 12V.png" class="imagem-sobreposta">
+            <img src="img/gabi/Lanterna de cabeça recarregável LED.png" class="imagem-sobreposta">
+        </div>
+    </div>
+    
+</section>
+
+<!-- Janela do Chatbot -->
+    <div class="chatbot-window">
+        <div class="chatbot-header">
+            <span>Chatbot - SCLA</span>
+            <button class="chatbot-close" aria-label="Fechar Chatbot">&times;</button>
+        </div>
+        <div class="chatbot-messages">
+            <div class="chatbot-message bot">
+                Olá! Como posso ajudar você hoje? Escolha uma pergunta abaixo:
+            </div>
+        </div>
+        <div class="chatbot-questions">
+            <button class="chatbot-question" data-question="1">Como comprar uma peça?</button>
+            <button class="chatbot-question" data-question="2">Qual é o prazo de entrega?</button>
+            <button class="chatbot-question" data-question="3">Como funciona o leilão "Compre 1, Leve 2"?</button>
+            <button class="chatbot-question" data-question="4">Como consigo uma doação?</button>
+            <button class="chatbot-question" data-question="5">Onde posso encontrar mais informações sobre os produtos?</button>
+        </div>
+    </div>
+
+    <section class="contato" id="contato">
+        <div class="contatos">                
+            <h2>CONTATO</h2>
+            <div class="contato-container">            
+                <form id="form-contato">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+                <div class="info-contato">
+                    <h3>Informações de Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua Kitizo Utiyama 283, Cursino - Saúde</p>
+                    <p><i class="fas fa-phone"></i> (11) 96702-6254</p>
+                    <p><i class="fas fa-envelope"></i> contato@scla.com.br</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/gabi/logo branco.png" alt="SCLA Logo"> </div>
+    
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#doacoes">Doações</a></li>
+                    <li><a href="#leilao">Leilão</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li> <li><a href="#">Valores</a></li> </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">FAQ</a></li> </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Gabrielle Rosa</p>
+        </div>
+    
+        <div class="footer-bg-shape-1"></div>
+        <div class="footer-bg-shape-2"></div>
+    </footer>
+
+
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

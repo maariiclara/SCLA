@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="css/produtos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container"> <div class="logo">
+                <img src="img/lorena/logo.jpg" alt="SCLA Logo">
+            </div>
+            <nav class="nav"> <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="carrinho.html" class="carrinho-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="carrinho-contador">0</span>
+                </a>
+                <div class="auth-buttons">
+                    <button id="login-btn" class="btn-login" href="login.html">Login</button> </div>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content" style="padding-top: 70px;"> <section id="materiais" class="materials-section container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="categoria-filtro" class="filter-label">Filtrar por Categoria:</label>
+                    <select id="categoria-filtro" class="filter-select">
+                        <option value="todos">Todas as Categorias</option>
+                    </select>
+                </div>
+                <div class="filter-group search-group">
+                    <label for="busca" class="filter-label">Buscar por Nome/Descrição:</label>
+                    <input type="text" id="busca" class="filter-input" placeholder="Ex: Motor, Válvula, Sensor">
+                </div>
+                <div class="filter-actions">
+                    <button id="aplicar-filtro" class="btn btn-primary">Aplicar Filtro</button>
+                    <button id="reset-filtro" class="btn btn-details">Limpar Filtro</button>
+                </div>
+            </div>
+            
+            <div id="itens-container" class="items-grid">
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="EPI 3M 6800 Full Face Respirator">
+                    <img src="img/lorena/Equipamento de proteção individual 3M.png" alt="Equipamento de proteção individual 3M">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>EPI 3M 6800 Full Face Respirator</h3>
+                        <p class="item-description">Respirador facial completo com proteção contra vapores.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="1">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Montagem e Produção" data-name="Rebitador pneumático Huck 2025">
+                    <img src="img/lorena/Rebitador pneumático Huck 2025.png" alt="Rebitador Pneumático Huck 2025">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Rebitador pneumático Huck 2025</h3>
+                        <p class="item-description">Equipamento pneumático para aplicação de rebites industriais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="2">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Cortadora Makita GA7021">
+                    <img src="img/lorena/Cortadora de disco abrasivo.png" alt="Cortadora Makita GA7021">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Cortadora Makita GA7021</h3>
+                        <p class="item-description">Esmerilhadeira industrial para corte com disco abrasivo.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="3">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Extrator de rolamento GearWrench 41740D">
+                    <img src="img/lorena/Extrator de rolamento 41740D.png" alt="Extrator de rolamento GearWrench 41740D">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Extrator de rolamento GearWrench 41740D</h3>
+                        <p class="item-description">Conjunto versátil para remoção de rolamentos.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="4">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Torquímetro Snap-On QD3R250">
+                    <img src="img/lorena/Torquímetro Snap-On QD.png" alt="Torquímetro Snap-On QD3R250">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Torquímetro Snap-On QD3R250</h3>
+                        <p class="item-description">Ferramenta precisa de estalo para torque controlado.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="5">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Espelho de inspeção General Tools 558">
+                    <img src="img/lorena/Espelho de inspeção.png" alt="Espelho de inspeção General Tools 558">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Espelho de inspeção General Tools 558</h3>
+                        <p class="item-description">Espelho com haste extensível para áreas de difícil acesso.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="6">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Fresadora Bridgeport Series I">
+                    <img src="img/lorena/Fresadora Bridgeport Series I.png" alt="Fresadora Bridgeport Series I">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Fresadora Bridgeport Series I</h3>
+                        <p class="item-description">Multímetro digital de true-RMS para aplicações elétricas e eletrônicas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="7">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Alicate decapador de fios Knipex 12 62 180">
+                    <img src="img/lorena/Alicate decapador de fios Knipex.png" alt="Alicate decapador de fios Knipex 12 62 180">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Alicate decapador de fios Knipex 12 62 180</h3>
+                        <p class="item-description">Alicate automático para remoção de isolação de cabos.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="8">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="item-card" data-category="Montagem e Produção" data-name="Serra fita JET JWBS-14DXPRO">
+                    <img src="img/lorena/Serra fita JET JWBS.png" alt="Serra fita JET JWBS-14DXPRO">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Serra fita JET JWBS-14DXPRO</h3>
+                        <p class="item-description">Serra vertical de precisão para cortes em madeira ou metal.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="9">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Medidor de temperatura Fluke 62 MAX+">
+                    <img src="img/lorena/Medidor de temperatura.png" alt="Medidor de temperatura Fluke 62 MAX+">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Medidor de temperatura Fluke 62 MAX+</h3>
+                        <p class="item-description">Termômetro infravermelho para medições sem contato.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="10">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Carrinho de transporte Magliner HMK119UA4">
+                    <img src="img/lorena/Carrinho de transporte Magliner.png" alt="Carrinho de transporte Magliner HMK119UA4">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Carrinho de transporte Magliner HMK119UA4</h3>
+                        <p class="item-description">Carrinho leve e resistente para transporte de materiais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="11">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Estação de solda por resistência">
+                    <img src="img/lorena/Estação de solda por resistência para chicotes.png" alt="Estação de solda por resistência">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Estação de solda por resistência</h3>
+                        <p class="item-description">Sistema industrial para soldagem precisa de chicotes.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="12">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Jogo de soquetes Stanley STMT71652 (23 peças)">
+                    <img src="img/lorena/Jogo de soquetes Stanley.png" alt="Jogo de soquetes Stanley STMT71652 (23 peças)">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Jogo de soquetes Stanley STMT71652 (23 peças)</h3>
+                        <p class="item-description">Conjunto completo para fixação com encaixe preciso.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="13">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Retífica pneumática Ingersoll Rand G1 Series">
+                    <img src="img/lorena/Retífica pneumática Ingersoll Rand G1 Series.png" alt="Retífica pneumática Ingersoll Rand G1 Series">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Retífica pneumática Ingersoll Rand G1 Series</h3>
+                        <p class="item-description">Ferramenta leve para acabamento e polimento.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="14">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Estação de primeiros socorros com armário">
+                    <img src="img/lorena/Estação de primeiros socorros.png" alt="Estação de primeiros socorros com armário">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Estação de primeiros socorros com armário</h3>
+                        <p class="item-description">Conjunto completo para atendimento emergencial em fábricas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="15">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Parafusadeira elétrica Makita DF012DSE">
+                    <img src="img/lorena/Parafusadeira elétrica Makita.png" alt="Parafusadeira elétrica Makita DF012DSE">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Parafusadeira elétrica Makita DF012DSE</h3>
+                        <p class="item-description">Ferramenta compacta para montagem com precisão.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="16">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Bancada de teste de chicotes elétricos automotivos">
+                    <img src="img/lorena/Bancada de teste de chicotes elétricos.png" alt="Bancada de teste de chicotes elétricos automotivos">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Bancada de teste de chicotes elétricos automotivos</h3>
+                        <p class="item-description">Equipamento para verificação de circuitos e conexões.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="17">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Micrômetro Starrett 436.1XRL-1">
+                    <img src="img/lorena/Micrômetro Starrett 436.1XRL-1.png" alt="Micrômetro Starrett 436.1XRL-1">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Micrômetro Starrett 436.1XRL-1</h3>
+                        <p class="item-description">Ferramenta para medições externas com alta exatidão.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="18">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="alicate amperímetro Fluke 376 FC">
+                    <img src="img/lorena/Alicate amperímetro Fluke 376.png" alt="Alicate amperímetro Fluke 376 FC">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Alicate amperímetro Fluke 376 FC</h3>
+                        <p class="item-description">Medidor de corrente com conexão sem contato direto.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="19">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Mesa elevatória hidráulica Vestil HYD-5-CB">
+                    <img src="img/lorena/Mesa elevatória hidráulica Vestil.png" alt="Mesa elevatória hidráulica Vestil HYD-5-CB">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Mesa elevatória hidráulica Vestil HYD-5-CB</h3>
+                        <p class="item-description">Plataforma hidráulica para elevação de cargas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="20">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Prensa manual JET H-Frame 20 Ton Press">
+                    <img src="img/lorena/Prensa manual_JET H-Frame.png" alt="Prensa manual JET H-Frame 20 Ton Press">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Prensa manual JET H-Frame 20 Ton Press</h3>
+                        <p class="item-description">Prensa hidráulica para trabalhos mecânicos exigentes.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="21">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Trava de segurança Brady 65673">
+                    <img src="img/lorena/Trava de segurança.png" alt="Trava de segurança Brady 65673">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Trava de segurança Brady 65673</h3>
+                        <p class="item-description">Dispositivo para bloqueio de painéis elétricos.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="22">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Torre de iluminação LED industrial portátil">
+                    <img src="img/lorena/Torre de iluminação LED industrial portátil.png" alt="Torre de iluminação LED industrial portátil">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Torre de iluminação LED industrial portátil</h3>
+                        <p class="item-description">Iluminação de alta intensidade para ambientes industriais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="23">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Paquímetro digital Mitutoyo 500-196-30">
+                    <img src="img/lorena/Paquímetro digital Mitutoyo.png" alt="Paquímetro digital Mitutoyo 500-196-30">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Paquímetro digital Mitutoyo 500-196-30</h3>
+                        <p class="item-description">Instrumento de medição com precisão digital.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="24">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Macaco hidráulico Blackhawk B6350 (3.5 Ton)">
+                    <img src="img/lorena/Macaco hidráulico.png" alt="Macaco hidráulico Blackhawk B6350 (3.5 Ton)">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Macaco hidráulico Blackhawk B6350 (3.5 Ton)</h3>
+                        <p class="item-description">Equipamento robusto para elevação de veículos pesados.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="25">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Mandril para torno Albrecht Keyless Drill Chuck">
+                    <img src="img/lorena/Mandril para torno Albrecht.png" alt="Mandril para torno Albrecht Keyless Drill Chuck">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Mandril para torno Albrecht Keyless Drill Chuck</h3>
+                        <p class="item-description">Mandril de aperto rápido e preciso, sem chave.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="26">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Limpador de peças Parts Washer Redline RLW220">
+                    <img src="img/lorena/Limpador de peças Parts Washer.png" alt="Limpador de peças Parts Washer Redline RLW220">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Limpador de peças Parts Washer Redline RLW220</h3>
+                        <p class="item-description">Lavadora industrial para limpeza de componentes.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="27">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Scanner de diagnóstico automotivo">
+                    <img src="img/lorena/Scanner de diagnóstico automotivo.png" alt="Scanner de diagnóstico automotivo">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Scanner de diagnóstico automotivo</h3>
+                        <p class="item-description">Ferramenta para leitura e análise de falhas veiculares.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="28">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Aplicador pneumático de selante 3M">
+                    <img src="img/lorena/Aplicador pneumático de selante 3M.png" alt="Aplicador pneumático de selante 3M">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Aplicador pneumático de selante 3M</h3>
+                        <p class="item-description">Ferramenta para vedação precisa em aplicações industriais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="29">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Chave de impacto pneumática Ingersoll Rand 2235TiMAX">
+                    <img src="img/lorena/Chave de impacto pneumática Ingersoll Rand.png" alt="Chave de impacto pneumática Ingersoll Rand 2235TiMAX">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Chave de impacto pneumática Ingersoll Rand 2235TiMAX</h3>
+                        <p class="item-description">Ferramenta pneumática de alta potência e durabilidade.</p>
+                        <div class="item-actions">
+                            <a href="produtocpreco.html" class="btn btn-primary btn-add-to-cart" data-id="30">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Torno mecânico Haas ST-10Y">
+                    <img src="img/lorena/Torno mecânico Haas.png" alt="Torno mecânico Haas ST-10Y">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Torno mecânico Haas ST-10Y</h3>
+                        <p class="item-description">Máquina CNC compacta para usinagem de precisão.</p>
+                        <a href="produtospreco.html" class="btn btn-saiba-mais" data-id="31">Saiba Mais</a>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Chave de fenda isolada Wiha 32095">
+                    <img src="img/lorena/Chave de fenda isolada Wiha 32095.png" alt="Chave de fenda isolada Wiha 32095">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Chave de fenda isolada Wiha 32095</h3>
+                        <p class="item-description">Ferramenta isolada para trabalhos elétricos seguros.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="32">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Chave Allen (jogo) Bondhus 20199">
+                    <img src="img/lorena/Chave Allen Bondhus.png" alt="Chave Allen (jogo) Bondhus 20199">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Chave Allen (jogo) Bondhus 20199</h3>
+                        <p class="item-description">Jogo de chaves hexagonais duráveis em formato L.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="33">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Sistema de monitoramento SKF IMx">
+                    <img src="img/lorena/Sistema de monitoramento de condição.png" alt="Sistema de monitoramento SKF IMx">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Sistema de monitoramento SKF IMx</h3>
+                        <p class="item-description">Equipamento fixo para análise contínua de máquinas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="34">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Carregador/testador Bosch BAT 645">
+                    <img src="img/lorena/Carregador_testador de baterias automotivas Bosch BAT 645.png" alt="Carregador/testador Bosch BAT 645">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Carregador/testador Bosch BAT 645</h3>
+                        <p class="item-description">Equipamento para manutenção de baterias automotivas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="35">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Esmerilhadeira DeWalt DWE402">
+                    <img src="img/lorena/Esmerilhadeira DeWalt DWE402.png" alt="Esmerilhadeira DeWalt DWE402">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Esmerilhadeira DeWalt DWE402</h3>
+                        <p class="item-description">Ferramenta compacta para desbaste e corte.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="36">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Alicate de corte lateral Klein Tools D248-8">
+                    <img src="img/lorena/Alicate de corte lateral Klein.png" alt="Alicate de corte lateral Klein Tools D248-8">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Alicate de corte lateral Klein Tools D248-8</h3>
+                        <p class="item-description">Alicate resistente para cortes precisos em fios e cabos.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="37">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Sistema fixo de inspeção com sensores e câmeras">
+                    <img src="img/lorena/Sistema fixo de inspeção com sensores e câmeras industriais.png" alt="Sistema fixo de inspeção com sensores e câmeras">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Sistema fixo de inspeção com sensores e câmeras</h3>
+                        <p class="item-description">Solução automatizada para controle de qualidade industrial.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-details" data-id="38">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Alicate de pressão Irwin Vise-Grip 10WR">
+                    <img src="img/lorena/Alicate de pressão Irwin Vise-Grip 10WR.png" alt="Alicate de pressão Irwin Vise-Grip 10WR">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Alicate de pressão Irwin Vise-Grip 10WR</h3>
+                        <p class="item-description">Ferramenta de fixação resistente com ajuste rápido.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="39">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Morsa de bancada Wilton 11104">
+                    <img src="img/lorena/Morsa de bancada Wilton 11104.png" alt="Morsa de bancada Wilton 11104">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Morsa de bancada Wilton 11104</h3>
+                        <p class="item-description">Morsa robusta para fixação em bancada de trabalho.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="40">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Manômetro industrial com sensor digital">
+                    <img src="img/lorena/Manômetro industrial com sensor digital integrado.png" alt="Manômetro industrial com sensor digital">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Manômetro industrial com sensor digital</h3>
+                        <p class="item-description">Medidor de pressão com leitura precisa em tempo real.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="41">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Furadeira de bancada JET JDP-15B">
+                    <img src="img/lorena/Furadeira de bancada JET JDP-15B.png" alt="Furadeira de bancada JET JDP-15B">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Furadeira de bancada JET JDP-15B</h3>
+                        <p class="item-description">Equipamento fixo para perfurações de alta estabilidade.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="42">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Multímetro digital Fluke 87V">
+                    <img src="img/lorena/Multímetro digital_Fluke 87V.png" alt="Multímetro digital Fluke 87V">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Multímetro digital Fluke 87V</h3>
+                        <p class="item-description">Instrumento de medição elétrica de alta precisão.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="43">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Manutenção Mecânica" data-name="Medidor de folga Mitutoyo 950-253">
+                    <img src="img/lorena/Medidor de folga Mitutoyo 950-253.png" alt="Medidor de folga Mitutoyo 950-253">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Medidor de folga Mitutoyo 950-253</h3>
+                        <p class="item-description">Ferramenta precisa para medição de folgas mínimas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="44">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Montagem e Produção" data-name="Guincho de corrente CM Lodestar Model R">
+                    <img src="img/lorena/Guincho de corrente CM.png" alt="Guincho de corrente CM Lodestar Model R">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Guincho de corrente CM Lodestar Model R</h3>
+                        <p class="item-description">Guincho elétrico para movimentação vertical de cargas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-saiba-mais" data-id="45">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Alicate de crimpar Klein Tools VDV226-110">
+                    <img src="img/lorena/Alicate de crimpar Klein Tools.png" alt="Alicate de crimpar Klein Tools VDV226-110">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Alicate de crimpar Klein Tools VDV226-110</h3>
+                        <p class="item-description">Alicate multifunção para terminais e conectores.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="46">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Segurança e Inspeção" data-name="Detector de gás BW Honeywell MicroClip X3">
+                    <img src="img/lorena/Detector de gás BW Honeywell.png" alt="Detector de gás BW Honeywell MicroClip X3">
+                    <div class="item-content">
+                        <span class="item-category">Segurança e Inspeção</span>
+                        <h3>Detector de gás BW Honeywell MicroClip X3</h3>
+                        <p class="item-description">Equipamento portátil para detecção de gases tóxicos.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="47">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Brocas de aço rápido Bosch HSS-G">
+                    <img src="img/lorena/Brocas de aço rápido Bosch HSS-G.png" alt="Brocas de aço rápido Bosch HSS-G">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Brocas de aço rápido Bosch HSS-G</h3>
+                        <p class="item-description">Brocas de alta resistência para perfuração em metais.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="48">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Elétrica e Eletrônica" data-name="Pistola de ar quente Bosch GHG 20-63">
+                    <img src="img/lorena/Pistola de ar quente Bosch GHG.png" alt="Pistola de ar quente Bosch GHG 20-63">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Eletrônica</span>
+                        <h3>Pistola de ar quente Bosch GHG 20-63</h3>
+                        <p class="item-description">Ferramenta para aplicação de calor em componentes.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="49">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-card" data-category="Usinagem e Metalurgia" data-name="Suporte magnético Noga Magnetic Base NB1100">
+                    <img src="img/lorena/Suporte magnético para relógio.png" alt="Suporte magnético Noga Magnetic Base NB1100">
+                    <div class="item-content">
+                        <span class="item-category">Usinagem e Metalurgia</span>
+                        <h3>Suporte magnético Noga Magnetic Base NB1100</h3>
+                        <p class="item-description">Base magnética ajustável para instrumentos de medição.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="50">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+
+  <!-- Botão do Chatbot -->
+  <button class="chatbot-button" aria-label="Abrir Chatbot">
+    <svg class="chatbot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 21l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+    </svg>
+</button>
+
+<!-- Janela do Chatbot -->
+<div class="chatbot-window">
+    <div class="chatbot-header">
+        <span>Chatbot - SCLA</span>
+        <button class="chatbot-close" aria-label="Fechar Chatbot">&times;</button>
+    </div>
+    <div class="chatbot-messages">
+        <div class="chatbot-message bot">
+            Olá! Como posso ajudar você hoje? Escolha uma pergunta abaixo:
+        </div>
+    </div>
+    <div class="chatbot-questions">
+        <button class="chatbot-question" data-question="1">Como comprar uma peça?</button>
+        <button class="chatbot-question" data-question="2">Qual é o prazo de entrega?</button>
+        <button class="chatbot-question" data-question="3">Como funciona o leilão "Compre 1, Leve 2"?</button>
+        <button class="chatbot-question" data-question="4">Como consigo uma doação?</button>
+        <button class="chatbot-question" data-question="5">Onde posso encontrar mais informações sobre os produtos?</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/lorena/logo branco.png" alt="SCLA Logo"> </div>
+    
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#doacoes">Doações</a></li>
+                    <li><a href="#leilao">Leilão</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li> <li><a href="#">Valores</a></li> </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">FAQ</a></li> </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Lorena Silva Ferreira</p>
+        </div>
+    
+        <div class="footer-bg-shape-1"></div>
+        <div class="footer-bg-shape-2"></div>
+    </footer>
+    
+
+    <script src="js/produtos.js"></script> </body>
+</html>

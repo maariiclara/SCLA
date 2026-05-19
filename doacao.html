@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doação</title>
+    <link rel="stylesheet" href="css/doacao.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="img/nicolle/logo.jpg" alt="SCLA Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="doacao.html">Doações</a></li>
+                    <li><a href="leilao.html">Leilão</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="carrinho.html" class="carrinho-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="carrinho-contador">0</span>
+                </a>
+                <div class="auth-buttons">
+                    <button id="login-btn" class="btn-login" href="login.html">Login</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="secao-como-funciona" id="como-funciona">
+        <div class="container">
+            <h2 class="titulo-secao">Como Funcionam as Doações</h2>
+            <div class="grade-passos">
+                <div class="cartao-passo">
+                    <div class="frente-passo">
+                        <div class="numero-passo">1</div>
+                        <div class="icone-passo"><i class="fas fa-user-plus"></i></div>
+                        <h3>Cadastre-se</h3>
+                    </div>
+                    <div class="verso-passo">
+                        <h3>Cadastre-se</h3>
+                        <p class="desc-principal-passo">Crie sua conta para acessar nosso catálogo e solicitar materiais.</p>
+                        <p class="desc-secundaria-passo">Registre-se facilmente para explorar materiais sustentáveis e iniciar seu projeto.</p>
+                    </div>
+                </div>
+                <div class="cartao-passo">
+                    <div class="frente-passo">
+                        <div class="numero-passo">2</div>
+                        <div class="icone-passo"><i class="fas fa-search"></i></div>
+                        <h3>Encontre Materiais</h3>
+                    </div>
+                    <div class="verso-passo">
+                        <h3>Encontre Materiais</h3>
+                        <p class="desc-principal-passo">Explore as categorias e use os filtros para achar o que precisa.</p>
+                        <p class="desc-secundaria-passo">Utilize filtros e categorias para localizar rapidamente os materiais ideais.</p>
+                    </div>
+                </div>
+                <div class="cartao-passo">
+                    <div class="frente-passo">
+                        <div class="numero-passo">3</div>
+                        <div class="icone-passo"><i class="fas fa-hand-holding-usd"></i></div>
+                        <h3>Solicite a Doação</h3>
+                    </div>
+                    <div class="verso-passo">
+                        <h3>Solicite a Doação</h3>
+                        <p class="desc-principal-passo">Adicione os itens desejados ao carrinho e finalize sua solicitação.</p>
+                        <p class="desc-secundaria-passo">Adicione itens ao carrinho e finalize sua solicitação de forma simples.</p>
+                    </div>
+                </div>
+                <div class="cartao-passo">
+                    <div class="frente-passo">
+                        <div class="numero-passo">4</div>
+                        <div class="icone-passo"><i class="fas fa-truck-loading"></i></div>
+                        <h3>Retire os Itens</h3>
+                    </div>
+                    <div class="verso-passo">
+                        <h3>Retire os Itens</h3>
+                        <p class="desc-principal-passo">Combine a retirada dos materiais diretamente com a fábrica.</p>
+                        <p class="desc-secundaria-passo">Coordene a retirada com a fábrica para receber seus materiais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content" style="padding-top: 70px;">
+        <section id="materiais" class="materials-section container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="categoria-filtro" class="filter-label">Filtrar por Categoria:</label>
+                    <select id="categoria-filtro" class="filter-select">
+                        <option value="todos">Todas as Categorias</option>
+                    </select>
+                </div>
+                <div class="filter-group search-group">
+                    <label for="busca" class="filter-label">Buscar por Nome/Descrição:</label>
+                    <input type="text" id="busca" class="filter-input" placeholder="Ex: Motor, Válvula, Sensor">
+                </div>
+                <div class="filter-actions">
+                    <button id="aplicar-filtro" class="btn btn-primary">Aplicar Filtro</button>
+                    <button id="reset-filtro" class="btn btn-details">Limpar Filtro</button>
+                </div>
+            </div>
+
+            <div id="itens-container" class="items-grid">
+                <div class="item-card"
+                     data-id="1"
+                     data-name="Chave estrela (jogo básico de 6 a 22mm)"
+                     data-category="Manutenção Mecânica"
+                     data-description="Essencial para mecânicos, usada em montagens pesadas com torque manual."
+                     data-image="img/nicolle/1.png"
+                     data-model="N/A" data-condition="Usado" data-quantity-available="50"> <img src="img/nicolle/1.png" alt="Equipamento de proteção individual 3M">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Chave estrela (jogo básico de 6 a 22mm)</h3>
+                        <p class="item-description">Essencial para mecânicos, usada em montagens pesadas com torque manual</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="1">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="1">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="2"
+                     data-name="Jogo de espátulas metálicas industriais"
+                     data-category="Manutenção Mecânica"
+                     data-description="Ideal para limpeza de juntas, retirada de selantes, graxa ou restos de adesivo."
+                     data-image="img/nicolle/Jogo de espátulas metálicas industriais.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="20">
+                    <img src="img/nicolle/Jogo de espátulas metálicas industriais.png" alt="Rebitador Pneumático Huck 2025">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Jogo de espátulas metálicas industriais</h3>
+                        <p class="item-description">Ideal para limpeza de juntas, retirada de selantes, graxa ou restos de adesivo.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="2">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="2">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="3"
+                     data-name="Pistola pneumática de ar tipo bico sopro"
+                     data-category="Manutenção Mecânica"
+                     data-description="Para limpeza rápida de áreas de difícil acesso, muito comum em chão de fábrica."
+                     data-image="img/nicolle/Pistola pneumática de ar tipo bico sopro.png"
+                     data-model="N/A"
+                     data-condition="Usado - Excelente"
+                     data-quantity-available="10">
+                    <img src="img/nicolle/Pistola pneumática de ar tipo bico sopro.png" alt="Cortadora Makita GA7021">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Pistola pneumática de ar tipo bico sopro</h3>
+                        <p class="item-description">Para limpeza rápida de áreas de difícil acesso, muito comum em chão de fábrica.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="3">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="3">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="4"
+                     data-name="Faixa/zebra de isolamento de área (30 metros)"
+                     data-category="Segurança Operacional"
+                     data-description="Isolamento visual de zonas perigosas durante manutenção ou montagem."
+                     data-image="img/nicolle/Faixa_zebra de isolamento de área (30 metros).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="500">
+                    <img src="img/nicolle/Faixa_zebra de isolamento de área (30 metros).png" alt="Extrator de rolamento GearWrench 41740D">
+                    <div class="item-content">
+                        <span class="item-category">Segurança Operacional</span>
+                        <h3>Faixa/zebra de isolamento de área (30 metros)</h3>
+                        <p class="item-description">Isolamento visual de zonas perigosas durante manutenção ou montagem.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="4">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="4">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="5"
+                     data-name="Sugador de óleo manual tipo seringa"
+                     data-category="Manutenção Mecânica"
+                     data-description="Para retirada de óleo de caixas ou diferenciais com pouco acesso."
+                     data-image="img/nicolle/Sugador de óleo manual tipo seringa.png"
+                     data-model="N/A"
+                     data-condition="Usado - Bom Estado"
+                     data-quantity-available="15">
+                    <img src="img/nicolle/Sugador de óleo manual tipo seringa.png" alt="Torquímetro Snap-On QD3R250">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Sugador de óleo manual tipo seringa</h3>
+                        <p class="item-description">Para retirada de óleo de caixas ou diferenciais com pouco acesso.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="5">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="5">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="6"
+                     data-name="Peneira magnética (varinha imantada telescópica)"
+                     data-category="Manutenção Mecânica"
+                     data-description="Ajuda a recolher parafusos e peças metálicas em locais de difícil acesso."
+                     data-image="img/nicolle/Peneira magnética (varinha imantada telescópica).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="30">
+                    <img src="img/nicolle/Peneira magnética (varinha imantada telescópica).png" alt="Espelho de inspeção General Tools 558">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Peneira magnética (varinha imantada telescópica)</h3>
+                        <p class="item-description">Ajuda a recolher parafusos e peças metálicas em locais de difícil acesso.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="6">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="6">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="7"
+                     data-name="Desengripante multiuso (aerosol)"
+                     data-category="Manutenção Mecânica"
+                     data-description="Produto indispensável em oficinas para soltar peças travadas."
+                     data-image="img/nicolle/Desengripante multiuso (aerosol).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="100">
+                    <img src="img/nicolle/Desengripante multiuso (aerosol).png" alt="Multímetro Fluke 179">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Desengripante multiuso (aerosol)</h3>
+                        <p class="item-description">Produto indispensável em oficinas para soltar peças travadas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="7">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="7">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="8"
+                     data-name="Suporte magnético para soquetes e ferramentas"
+                     data-category="Manutenção Mecânica"
+                     data-description="Organização rápida e prática na linha de montagem ou manutenção."
+                     data-image="img/nicolle/Suporte magnético para soquetes e ferramentas.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="40">
+                    <img src="img/nicolle/Suporte magnético para soquetes e ferramentas.png" alt="Alicate Amperímetro Fluke 376 FC">
+                    <div class="item-content">
+                        <span class="item-category">Manutenção Mecânica</span>
+                        <h3>Suporte magnético para soquetes e ferramentas</h3>
+                        <p class="item-description">Organização rápida e prática na linha de montagem ou manutenção.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="8">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="8">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="9"
+                     data-name="Chave catraca manual com soquetes básicos (1/2” ou 3/8”)"
+                     data-category="Montagem e Produção"
+                     data-description="Custo acessível e muito útil em montagem de peças grandes."
+                     data-image="img/nicolle/Chave catraca manual com soquetes básicos (1_2” ou 3_8”).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="25">
+                    <img src="img/nicolle/Chave catraca manual com soquetes básicos (1_2” ou 3_8”).png" alt="Serra fita JET JWBS-14DXPRO">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Chave catraca manual com soquetes básicos (1/2” ou 3/8”)</h3>
+                        <p class="item-description">Custo acessível e muito útil em montagem de peças grandes.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="9">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="9">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="10"
+                     data-name="Marcador industrial (tinta tipo paint marker)"
+                     data-category="Montagem e Produção"
+                     data-description="Para marcação em superfícies metálicas na linha de produção."
+                     data-image="img/nicolle/Marcador industrial (tinta tipo paint marker).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="150">
+                    <img src="img/nicolle/Marcador industrial (tinta tipo paint marker).png" alt="Medidor de temperatura Fluke 62 MAX+">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Marcador industrial (tinta tipo paint marker)</h3>
+                        <p class="item-description">Para marcação em superfícies metálicas na linha de produção.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="10">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="10">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="11"
+                     data-name="Bico de graxa tipo alavanca manual"
+                     data-category="Montagem e Produção"
+                     data-description="Ferramenta comum para lubrificação de pivôs, cruzetas, buchas, etc."
+                     data-image="img/nicolle/Bico de graxa tipo alavanca manual.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="18">
+                    <img src="img/nicolle/Bico de graxa tipo alavanca manual.png" alt="Carrinho de transporte Magliner HMK119UA4">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Bico de graxa tipo alavanca manual</h3>
+                        <p class="item-description">Ferramenta comum para lubrificação de pivôs, cruzetas, buchas, etc.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="11">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="11">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="12"
+                     data-name="Chave torx e allen em formato tipo canivete"
+                     data-category="Montagem e Produção"
+                     data-description="Compacto, barato e essencial na montagem de módulos e painéis."
+                     data-image="img/nicolle/Chave torx e allen em formato tipo canivete.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="75">
+                    <img src="img/nicolle/Chave torx e allen em formato tipo canivete.png" alt="Estação de solda por resistência">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Chave torx e allen em formato tipo canivete</h3>
+                        <p class="item-description">Compacto, barato e essencial na montagem de módulos e painéis.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="12">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="12">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="13"
+                     data-name="Nível de bolha industrial (alumínio)"
+                     data-category="Montagem e Produção"
+                     data-description="Para verificar nivelamento de peças durante montagem de grandes estruturas."
+                     data-image="img/nicolle/Nível de bolha industrial (alumínio).png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="8">
+                    <img src="img/nicolle/Nível de bolha industrial (alumínio).png" alt="Jogo de soquetes Stanley STMT71652 (23 peças)">
+                    <div class="item-content">
+                        <span class="item-category">Montagem e Produção</span>
+                        <h3>Nível de bolha industrial (alumínio)</h3>
+                        <p class="item-description">Para verificar nivelamento de peças durante montagem de grandes estruturas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="13">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="13">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="14"
+                     data-name="Mini multímetro digital básico (modelo genérico tipo DT-830B)"
+                     data-category="Elétrica e Diagnóstico"
+                     data-description="Ferramenta suficiente para testes simples de voltagem/resistência."
+                     data-image="img/nicolle/Mini multímetro digital básico (modelo genérico tipo DT-830B).png"
+                     data-model="DT-830B"
+                     data-condition="Usado"
+                     data-quantity-available="35">
+                    <img src="img/nicolle/Mini multímetro digital básico (modelo genérico tipo DT-830B).png" alt="Retífica pneumática Ingersoll Rand G1 Series">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Diagnóstico</span>
+                        <h3>Mini multímetro digital básico (modelo genérico tipo DT-830B)</h3>
+                        <p class="item-description">Ferramenta suficiente para testes simples de voltagem/resistência.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="14">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="14">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="15"
+                     data-name="Extrator de terminais automotivos (kit básico)"
+                     data-category="Elétrica e Diagnóstico"
+                     data-description="Utilizado em conectores de chicotes elétricos."
+                     data-image="img/nicolle/Extrator de terminais automotivos (kit básico.png"
+                     data-model="Kit Básico"
+                     data-condition="Usado"
+                     data-quantity-available="20">
+                    <img src="img/nicolle/Extrator de terminais automotivos (kit básico.png" alt="Estação de primeiros socorros com armário">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Diagnóstico</span>
+                        <h3>Extrator de terminais automotivos (kit básico)</h3>
+                        <p class="item-description">Utilizado em conectores de chicotes elétricos..</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="15">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="15">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="16"
+                     data-name="Pinça jacaré com fio (kit simples para testes elétricos)"
+                     data-category="Elétrica e Diagnóstico"
+                     data-description="Acessório de apoio para diagnósticos em bancada."
+                     data-image="img/nicolle/Pinça jacaré com fio (kit simples para testes elétricos).png"
+                     data-model="Kit Simples"
+                     data-condition="Usado"
+                     data-quantity-available="45">
+                    <img src="img/nicolle/Pinça jacaré com fio (kit simples para testes elétricos).png" alt="Parafusadeira elétrica Makita DF012DSE">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Diagnóstico</span>
+                        <h3>Pinça jacaré com fio (kit simples para testes elétricos)</h3>
+                        <p class="item-description">Acessório de apoio para diagnósticos em bancada.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="16">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="16">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="17"
+                     data-name="Lâmpada de teste automotiva 12V"
+                     data-category="Elétrica e Diagnóstico"
+                     data-description="Muito usada para testes rápidos em chicotes ou fusíveis."
+                     data-image="img/nicolle/Lâmpada de teste automotiva 12V.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="60">
+                    <img src="img/nicolle/Lâmpada de teste automotiva 12V.png" alt="Bancada de teste de chicotes elétricos automotivos">
+                    <div class="item-content">
+                        <span class="item-category">Elétrica e Diagnóstico</span>
+                        <h3>Lâmpada de teste automotiva 12V</h3>
+                        <p class="item-description">Muito usada para testes rápidos em chicotes ou fusíveis.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="17">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="17">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="18"
+                     data-name="Espelho articulado com LED para inspeção"
+                     data-category="Segurança Operacional"
+                     data-description="Permite visualização sob caminhões e áreas de difícil acesso."
+                     data-image="img/nicolle/Espelho articulado com LED para inspeçã.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="12">
+                    <img src="img/nicolle/Espelho articulado com LED para inspeçã.png" alt="Micrômetro Starrett 436.1XRL-1">
+                    <div class="item-content">
+                        <span class="item-category">Segurança Operacional</span>
+                        <h3>Espelho articulado com LED para inspeção</h3>
+                        <p class="item-description">Permite visualização sob caminhões e áreas de difícil acesso.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="18">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="18">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="19"
+                     data-name="Lanterna de cabeça recarregável LED"
+                     data-category="Segurança Operacional"
+                     data-description="Muito útil para liberar as mãos durante inspeções."
+                     data-image="img/nicolle/Lanterna de cabeça recarregável LED.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="28">
+                    <img src="img/nicolle/Lanterna de cabeça recarregável LED.png" alt="Alicate amperímetro Fluke 376 FC">
+                    <div class="item-content">
+                        <span class="item-category">Segurança Operacional</span>
+                        <h3>Lanterna de cabeça recarregável LED</h3>
+                        <p class="item-description">Muito útil para liberar as mãos durante inspeções</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="19">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="19">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="20"
+                     data-name="Trava de segurança tipo cadeado Lockout Tagout (LOTO)"
+                     data-category="Segurança Operacional"
+                     data-description="Equipamento essencial para segurança em manutenções elétricas/mecânicas."
+                     data-image="img/nicolle/Trava de segurança tipo cadeado Lockout Tagout (LOTO.png"
+                     data-model="LOTO"
+                     data-condition="Usado"
+                     data-quantity-available="90">
+                    <img src="img/nicolle/Trava de segurança tipo cadeado Lockout Tagout (LOTO.png" alt="Mesa elevatória hidráulica Vestil HYD-5-CB">
+                    <div class="item-content">
+                        <span class="item-category">Segurança Operacional</span>
+                        <h3>Trava de segurança tipo cadeado Lockout Tagout (LOTO)</h3>
+                        <p class="item-description">Equipamento essencial para segurança em manutenções elétricas/mecânicas.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="20">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="20">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card"
+                     data-id="21"
+                     data-name="Protetor auricular tipo concha"
+                     data-category="Segurança Operacional"
+                     data-description="Proteção auditiva em áreas de alto ruído na fábrica."
+                     data-image="img/nicolle/Protetor auricular tipo concha.png"
+                     data-model="N/A"
+                     data-condition="Usado"
+                     data-quantity-available="180">
+                    <img src="img/nicolle/Protetor auricular tipo concha.png" alt="Prensa manual JET H-Frame 20 Ton Press">
+                    <div class="item-content">
+                        <span class="item-category">Segurança Operacional</span>
+                        <h3>Protetor auricular tipo concha</h3>
+                        <p class="item-description">Proteção auditiva em áreas de alto ruído na fábrica.</p>
+                        <div class="item-actions">
+                            <button class="btn btn-primary btn-add-to-cart" data-id="21">Adicionar ao Carrinho</button>
+                            <button class="btn btn-details" data-id="21">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="chatbot-button" aria-label="Abrir Chatbot">
+        <svg class="chatbot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 21l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+        </svg>
+    </button>
+
+    <div class="chatbot-window">
+        <div class="chatbot-header">
+            <span>Chatbot - SCLA</span>
+            <button class="chatbot-close" aria-label="Fechar Chatbot">×</button>
+        </div>
+        <div class="chatbot-messages">
+            <div class="chatbot-message bot">
+                Olá! Como posso ajudar você hoje? Escolha uma pergunta abaixo:
+            </div>
+        </div>
+        <div class="chatbot-questions">
+            <button class="chatbot-question" data-question="1">Como comprar uma peça?</button>
+            <button class="chatbot-question" data-question="2">Qual é o prazo de entrega?</button>
+            <button class="chatbot-question" data-question="3">Como funciona o leilão "Compre 1, Leve 2"?</button>
+            <button class="chatbot-question" data-question="4">Como consigo uma doação?</button>
+            <button class="chatbot-question" data-question="5">Onde posso encontrar mais informações sobre os produtos?</button>
+        </div>
+    </div>
+
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <img id="modalImage" src="" alt="Product Image">
+        <div class="modal-info-content">
+            <span id="modalCategory" class="item-category"></span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+
+            <div class="modal-product-meta">
+                <p><strong>Condição:</strong> <span id="modalCondition"></span></p>
+                <p><strong>Disponível:</strong> <span id="modalAvailability"></span> unidades</p>
+            </div>
+
+            <div class="modal-quantity-selector">
+                <label for="modalQuantity">Quantidade:</label>
+                <div class="quantity-controls">
+                    <button class="quantity-btn qty-minus">-</button>
+                    <input type="number" id="modalQuantity" class="quantity-input" value="1" min="1">
+                    <button class="quantity-btn qty-plus">+</button>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn btn-primary btn-add-to-cart-modal">Solicitar Doação</button>
+                <button class="btn btn-details-close">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="img/nicolle/logo branco.png" alt="SCLA Logo">
+            </div>
+            <div class="footer-column">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#doacoes">Doações</a></li>
+                    <li><a href="#leilao">Leilão</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SOBRE NÓS</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#">Nossa Missão</a></li>
+                    <li><a href="#">Valores</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-icons-new">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© Página feita por Nicolle Santa Rosa Coutinho</p>
+        </div>
+        <div class="footer-bg-shape-1"></div>
+        <div class="footer-bg-shape-2"></div>
+    </footer>
+
+    <script src="js/doacao.js"></script>
+</body>
+</html>
